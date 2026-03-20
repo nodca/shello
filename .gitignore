@@ -1,0 +1,14 @@
+# 编译产物
+shello
+shello.exe
+
+# 误操作产生的空文件
+--type
+
+# Go 工具链
+*.test
+*.out
+
+# 系统文件
+.DS_Store
+Thumbs.db
