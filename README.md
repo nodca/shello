@@ -14,7 +14,11 @@ ollama pull qwen3.5:2b
 ## 安装
 
 ```bash
-git clone <repo>
+# 方式一：go install（推荐）
+go install github.com/nodca/shello@latest
+
+# 方式二：从源码编译
+git clone https://github.com/nodca/shello.git
 cd shello
 go build -o shello .
 sudo cp shello /usr/local/bin/
